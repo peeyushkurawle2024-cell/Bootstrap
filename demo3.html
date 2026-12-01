@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <style>
+
+            .container
+            {
+                display:flex;
+                background:aqua;
+                /*flex-direction:column;*/
+                /* flex-direction:column-reverse; */
+                flex-wrap:wrap;
+                justify-content: space-around;
+            }
+            .container div /*Nested Selector*/
+            {
+                margin:15px;
+                padding:20px;
+                background:pink;
+                flex: 1 1 200px;
+            }
+           @media (max-width:600px)
+           {
+            .container
+            {
+                flex-direction: column;
+                    
+            } 
+
+           }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div>div1</div>
+            <div>div1</div>
+            <div>div1</div>
+        </div>
+    </body>
+</html>
